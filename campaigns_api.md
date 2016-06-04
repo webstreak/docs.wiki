@@ -35,6 +35,7 @@ GET /clients/client_id/campaigns?api_key=apikey
     "end_date":"2014-09-30",
     "budget":"3000.0",
     "name":"NewCar",
+    "product_type": "Search",
     "utm_campaign_name": "UsedCar"
   },
   {
@@ -43,6 +44,7 @@ GET /clients/client_id/campaigns?api_key=apikey
     "end_date":"2014-10-30",
     "budget":"2000.0",
     "name":"UsedCar",
+    "product_type": "Search",
     "utm_campaign_name": "UsedCar"
   }
 ]
