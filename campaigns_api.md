@@ -23,7 +23,7 @@ Response example:
 
 #### Campaigns
 Params: api_key(required), client_id(required), start_date(optional), end_date(optional)
-Date Format: YYYYMMDD  
+##### Date Format: YYYYMMDD
 GET /clients/client_id/campaigns?api_key=apikey  
 Response example:  
 ```json
@@ -49,7 +49,7 @@ Response example:
 
 #### Campaigns Results
 Params: api_key(required), client_id(required), campaign_id(required), start_date(optional), end_date(optional)
-Date Format: YYYYMMDD    
+##### Date Format: YYYYMMDD    
 GET /clients/client_id/campaigns/campaign_id/campaign_results?api_key=apikey&start_date=20160501&end_date=20160530
 Response example:  
 ```json
