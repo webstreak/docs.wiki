@@ -31,6 +31,7 @@ GET /clients/client_id/campaigns?api_key=apikey
 [
   {
     "id":17667,
+    "white_label_id": "1234ABC",
     "start_date":"2014-09-04",
     "end_date":"2014-09-30",
     "budget":"3000.0",
@@ -51,7 +52,7 @@ GET /clients/client_id/campaigns?api_key=apikey
 ```
 
 #### Campaigns Results
-Params: api_key(required), client_id(required), campaign_id(required), start_date(optional), end_date(optional)
+Params: api_key(required), client_id(required), campaign_id || white_label_id (required), start_date(optional), end_date(optional)
 ##### Date Format: YYYYMMDD    
 GET /clients/client_id/campaigns/campaign_id/campaign_results?api_key=apikey&start_date=20160501&end_date=20160530
 
