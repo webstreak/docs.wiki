@@ -41,6 +41,7 @@ GET /clients/client_id/campaigns?api_key=apikey
   },
   {
     "id":17668,
+    "white_label_id": "1235ABC",
     "start_date":"2014-10-01",
     "end_date":"2014-10-30",
     "budget":"2000.0",
