@@ -22,9 +22,9 @@ GET /clients?api_key=apikey
 ```
 
 #### Campaigns
-Params: api_key(required), client_id(required), start_date(optional), end_date(optional)
+Params: api_key(required), start_date(optional), end_date(optional)
 ##### Date Format: YYYYMMDD
-GET /clients/client_id/campaigns?api_key=apikey  
+GET /campaigns?api_key=apikey  
 
 ##### Response example:  
 ```json
@@ -53,11 +53,12 @@ GET /clients/client_id/campaigns?api_key=apikey
 ```
 
 #### Campaigns Results
-Params: api_key(required), client_id(required), campaign_id || white_label_id (required), start_date(optional), end_date(optional)
+Params: api_key(required), campaign_id(required), start_date(optional), end_date(optional)
+Note: campaign_id may either be a webstreak campaign id or a white label ID which you have provided
 ##### Date Format: YYYYMMDD    
-GET /clients/client_id/campaigns/campaign_id/campaign_results?api_key=apikey&start_date=20160501&end_date=20160530
+GET /campaigns/campaign_id/campaign_results?api_key=apikey&start_date=20160501&end_date=20160530
 
-##### Response example:  
+##### Response example (non-email campaign):  
 ```json
 [
   {
@@ -66,4 +67,21 @@ GET /clients/client_id/campaigns/campaign_id/campaign_results?api_key=apikey&sta
     "date": "2016-05-08"
   }
 ]
+```
+
+##### Response example (email campaign):  
+```json
+{  
+   "name":"CampaignName",
+   "id":56241,
+   "subject":"Subject Line",
+   "hardbounce":2591,
+   "softbounce":35894,
+   "opens":998,
+   "unique_opens":804,
+   "ordered":34000,
+   "delivered":35000,
+   "clicks":30,
+   "launch_date":"2016-06-28T08:30:00.000-04:00"
+}
 ```
