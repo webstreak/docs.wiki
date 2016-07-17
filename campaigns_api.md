@@ -2,7 +2,7 @@
 
 #### Clients
 Params: api_key(required)  
-GET /clients?api_key=apikey  
+`GET /clients?api_key=apikey`  
 ##### Response example:  
 ```json
 [
@@ -24,7 +24,7 @@ GET /clients?api_key=apikey
 #### Campaigns
 Params: api_key(required), start_date(optional), end_date(optional)
 ##### Date Format: YYYYMMDD
-GET /campaigns?api_key=apikey  
+`GET /campaigns?api_key=apikey` 
 
 ##### Response example:  
 ```json
@@ -56,7 +56,7 @@ GET /campaigns?api_key=apikey
 Params: api_key(required), campaign_id(required), start_date(optional), end_date(optional)
 Note: campaign_id may either be a webstreak campaign id or a white label ID which you have provided
 ##### Date Format: YYYYMMDD    
-GET /campaigns/campaign_id/campaign_results?api_key=apikey&start_date=20160501&end_date=20160530
+`GET /campaigns/campaign_id/campaign_results?api_key=apikey&start_date=20160501&end_date=20160530`
 
 ##### Response example (non-email campaign):  
 ```json
