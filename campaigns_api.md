@@ -79,7 +79,6 @@ GET /campaigns/campaign_id/campaign_results?api_key=apikey&start_date=20160501&e
    "softbounce":35894,
    "opens":998,
    "unique_opens":804,
-   "ordered":34000,
    "delivered":35000,
    "clicks":30,
    "launch_date":"2016-06-28T08:30:00.000-04:00"
